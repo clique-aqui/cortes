@@ -1678,5 +1678,61 @@
       "titulo": "Jogando a NPC do alto da ponte",
       "modelo": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "PricklyMoralClipzBIRB-ZWURL3Hj8zKY7cyQ",
+    "broadcaster_id": "132230344",
+    "broadcaster_name": "moistcr1tikal",
+    "game_id": "1867279146",
+    "plataforma": "twitch",
+    "canal": "moistcr1tikal",
+    "titulo": "Valid Crashout",
+    "title": "Valid Crashout",
+    "url": "https://www.twitch.tv/moistcr1tikal/clip/PricklyMoralClipzBIRB-ZWURL3Hj8zKY7cyQ",
+    "visualizacoes": 429,
+    "view_count": 429,
+    "criado_em": "2026-11-29T04:44:48Z",
+    "created_at": "2026-11-29T04:44:48Z",
+    "duracao": 60,
+    "duration": 60,
+    "idioma": "en",
+    "categoria": "Grand Theft Auto VI",
+    "pontuacao": 90.69,
+    "analise_ia": {
+      "potencial": 50,
+      "categoria": "reação",
+      "conteudo_improprio": false,
+      "motivo": "A reação com piadas sobre as Tartarugas Ninjas é divertida, mas o ritmo é um pouco lento para virar um Short altamente viral.",
+      "titulo": "Reagindo à cena da festa na boate",
+      "modelo": "gemini-3.6-flash"
+    }
+  },
+  {
+    "id": "EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK",
+    "broadcaster_id": "207813352",
+    "broadcaster_name": "HasanAbi",
+    "game_id": "1867279146",
+    "plataforma": "twitch",
+    "canal": "HasanAbi",
+    "titulo": "BEAST MODE DUDE ... Oh no",
+    "title": "BEAST MODE DUDE ... Oh no",
+    "url": "https://www.twitch.tv/hasanabi/clip/EnjoyableCrypticDragonAsianGlow-0TQquyZ0Px40B9QK",
+    "visualizacoes": 407,
+    "view_count": 407,
+    "criado_em": "2026-11-29T04:06:10Z",
+    "created_at": "2026-11-29T04:06:10Z",
+    "duracao": 30,
+    "duration": 30,
+    "idioma": "en",
+    "categoria": "Grand Theft Auto VI",
+    "pontuacao": 87.86,
+    "analise_ia": {
+      "potencial": 85,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "Timing cômico perfeito do streamer se gabando do veículo e capotando imediatamente em seguida, gerando uma reação engraçada.",
+      "titulo": "Capotando o carro logo após se gabar dele no GTA",
+      "modelo": "gemini-3.6-flash"
+    }
   }
 ]
