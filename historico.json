@@ -639,5 +639,17 @@
     "twitch": "https://www.twitch.tv/dmitry_bale/clip/AmazonianAmorphousCarrotShadyLulu-jPpmHA9MfMhoyonT",
     "privacidade": "public",
     "pontuacao_ia": 90.0
+  },
+  {
+    "quando": "2026-12-04T10:00:01.292600+00:00",
+    "streamer": "MissMikkaa",
+    "jogo": "Grand Theft Auto VI",
+    "titulo": "Tentou ser amigo do tigre e deu ruim",
+    "titulo_original": "Good kitty!",
+    "views": 498,
+    "youtube": "https://youtube.com/shorts/ShE8lZqfXZw",
+    "twitch": "https://www.twitch.tv/missmikkaa/clip/FancyGoldenLeopardCoolStoryBro-zxFX3yYR0G1fsIyZ",
+    "privacidade": "public",
+    "pontuacao_ia": 75.0
   }
 ]
