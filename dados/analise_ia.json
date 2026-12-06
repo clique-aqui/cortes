@@ -2770,5 +2770,33 @@
       "titulo": "Grupo discute vingança em conversa tensa no RP",
       "modelo": "gemini-3.8-flash"
     }
+  },
+  {
+    "id": "ColdSpookyLobsterKippa-lCIxDV2eOlXz4wM4",
+    "broadcaster_id": "90075649",
+    "broadcaster_name": "IlloJuan",
+    "game_id": "1867279146",
+    "plataforma": "twitch",
+    "canal": "IlloJuan",
+    "titulo": "adio",
+    "title": "adio",
+    "url": "https://www.twitch.tv/illojuan/clip/ColdSpookyLobsterKippa-lCIxDV2eOlXz4wM4",
+    "visualizacoes": 1077,
+    "view_count": 1077,
+    "criado_em": "2026-12-06T19:47:07Z",
+    "created_at": "2026-12-06T19:47:07Z",
+    "duracao": 24.2,
+    "duration": 24.2,
+    "idioma": "es",
+    "categoria": "Grand Theft Auto VI",
+    "pontuacao": 98.64,
+    "analise_ia": {
+      "potencial": 75,
+      "categoria": "surpreendente",
+      "conteudo_improprio": false,
+      "motivo": "O streamer comenta assustado sobre o som de um trovão e, logo depois, o avião cai de repente na floresta gerando uma reação cômica e inesperada.",
+      "titulo": "Streamer leva susto e sofre acidente de aviao",
+      "modelo": "gemini-3.5-flash-lite"
+    }
   }
 ]
