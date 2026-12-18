@@ -4366,5 +4366,33 @@
       "titulo": "Jogadora nega ser mãe de outra personagem no RP",
       "modelo": "gemini-3.8-flash"
     }
+  },
+  {
+    "id": "HealthyLongGoblinBigBrother-0Dnp63X3iVUmRpab",
+    "broadcaster_id": "231634715",
+    "broadcaster_name": "Michou",
+    "game_id": "1867279146",
+    "plataforma": "twitch",
+    "canal": "Michou",
+    "titulo": ".",
+    "title": ".",
+    "url": "https://www.twitch.tv/michou/clip/HealthyLongGoblinBigBrother-0Dnp63X3iVUmRpab",
+    "visualizacoes": 182,
+    "view_count": 182,
+    "criado_em": "2026-12-17T21:49:45Z",
+    "created_at": "2026-12-17T21:49:45Z",
+    "duracao": 42.3,
+    "duration": 42.3,
+    "idioma": "fr",
+    "categoria": "Grand Theft Auto VI",
+    "pontuacao": 95.43,
+    "analise_ia": {
+      "potencial": 50,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "O streamer reage com humor ao comportamento inusitado de um NPC no jogo, mas o clipe tem um ritmo um pouco lento.",
+      "titulo": "Streamer reage a NPC bizarro no GTA",
+      "modelo": "gemini-3.6-flash"
+    }
   }
 ]
