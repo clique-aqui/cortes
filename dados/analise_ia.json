@@ -4394,5 +4394,61 @@
       "titulo": "Streamer reage a NPC bizarro no GTA",
       "modelo": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "CallousBlatantStrawberryCoolStoryBob-YFcS0iks3usdiJ9D",
+    "broadcaster_id": "50988750",
+    "broadcaster_name": "stylishnoob4",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "stylishnoob4",
+    "titulo": "しちしんししゅつつ",
+    "title": "しちしんししゅつつ",
+    "url": "https://www.twitch.tv/stylishnoob4/clip/CallousBlatantStrawberryCoolStoryBob-YFcS0iks3usdiJ9D",
+    "visualizacoes": 23661,
+    "view_count": 23661,
+    "criado_em": "2026-12-17T15:49:06Z",
+    "created_at": "2026-12-17T15:49:06Z",
+    "duracao": 60,
+    "duration": 60,
+    "idioma": "ja",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 90.11,
+    "analise_ia": {
+      "potencial": 25,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "O clipe mostra uma conversa repetitiva e piadas internas de GTA RP que podem não fazer sentido para um público geral no YouTube Shorts, embora tenha alguma diversão.",
+      "titulo": "Streamer brinca e repete frase engraçada com amigos",
+      "modelo": "gemini-3.5-flash-lite"
+    }
+  },
+  {
+    "id": "AssiduousCrazyBearCeilingCat-MluWxH6IRFiTF8pn",
+    "broadcaster_id": "818506560",
+    "broadcaster_name": "ごっちゃんマイキー",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "ごっちゃんマイキー",
+    "titulo": "ここだけストグラ（ウェスカー＆ケインオー＆まいにい）",
+    "title": "ここだけストグラ（ウェスカー＆ケインオー＆まいにい）",
+    "url": "https://www.twitch.tv/gocchanmikey/clip/AssiduousCrazyBearCeilingCat-MluWxH6IRFiTF8pn",
+    "visualizacoes": 9380,
+    "view_count": 9380,
+    "criado_em": "2026-12-17T17:58:16Z",
+    "created_at": "2026-12-17T17:58:16Z",
+    "duracao": 60,
+    "duration": 60,
+    "idioma": "ja",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 60.83,
+    "analise_ia": {
+      "potencial": 65,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "Interação divertida e cheia de zoeira entre os personagens durante o GTA RP.",
+      "titulo": "Galera fazendo fofoca e zoando no GTA RP",
+      "modelo": "gemini-3.6-flash"
+    }
   }
 ]
