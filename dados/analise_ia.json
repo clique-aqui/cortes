@@ -4786,5 +4786,61 @@
       "titulo": "Tocando diss track e dançando na reunião da polícia",
       "modelo": "gemini-3.8-flash"
     }
+  },
+  {
+    "id": "PlacidSneakyPizzaTinyFace-oZD7RiXIIuc3RDQw",
+    "broadcaster_id": "212474095",
+    "broadcaster_name": "ギルくん",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "ギルくん",
+    "titulo": "空の悪魔はヘリ禁止！！　【VCR STORY】",
+    "title": "空の悪魔はヘリ禁止！！　【VCR STORY】",
+    "url": "https://www.twitch.tv/guilty1223/clip/PlacidSneakyPizzaTinyFace-oZD7RiXIIuc3RDQw",
+    "visualizacoes": 8140,
+    "view_count": 8140,
+    "criado_em": "2026-12-19T13:41:51Z",
+    "created_at": "2026-12-19T13:41:51Z",
+    "duracao": 58.1,
+    "duration": 58.1,
+    "idioma": "ja",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 91.11,
+    "analise_ia": {
+      "potencial": 50,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "O clipe tem momentos cômicos sobre a regra de proibir o uso de helicópteros, mas o ritmo é um pouco lento e a conversa se arrasta.",
+      "titulo": "Regra nova proíbe helicópteros no servidor",
+      "modelo": "gemini-3.5-flash-lite"
+    }
+  },
+  {
+    "id": "DullCarefulGalagoTwitchRPG-UVt5603WMzxuWZP8",
+    "broadcaster_id": "50988750",
+    "broadcaster_name": "stylishnoob4",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "stylishnoob4",
+    "titulo": "ガチアウト",
+    "title": "ガチアウト",
+    "url": "https://www.twitch.tv/stylishnoob4/clip/DullCarefulGalagoTwitchRPG-UVt5603WMzxuWZP8",
+    "visualizacoes": 6586,
+    "view_count": 6586,
+    "criado_em": "2026-12-19T12:41:16Z",
+    "created_at": "2026-12-19T12:41:16Z",
+    "duracao": 60,
+    "duration": 60,
+    "idioma": "ja",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 81.14,
+    "analise_ia": {
+      "potencial": 75,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "O streamer tem uma reação exagerada e cômica jogando um caça-níquel no jogo.",
+      "titulo": "Streamer reage com desespero em caça-níquel no GTA V",
+      "modelo": "gemini-3.5-flash-lite"
+    }
   }
 ]
