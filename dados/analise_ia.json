@@ -4926,5 +4926,61 @@
       "titulo": "Comemorando a conquista de uma semente rara no GTA RP",
       "modelo": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "AmusedSwissPancakeRitzMitz-aYhTtpPSue4MgfMo",
+    "broadcaster_id": "480299813",
+    "broadcaster_name": "reemknocks",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "reemknocks",
+    "titulo": "IM A OFFLINE GAMER 💫 All It Takes Is Dedication To Create A Lifestyle 💫 !discord !yt !com",
+    "title": "IM A OFFLINE GAMER 💫 All It Takes Is Dedication To Create A Lifestyle 💫 !discord !yt !com",
+    "url": "https://www.twitch.tv/reemknocks/clip/AmusedSwissPancakeRitzMitz-aYhTtpPSue4MgfMo",
+    "visualizacoes": 422,
+    "view_count": 422,
+    "criado_em": "2026-12-20T11:30:21Z",
+    "created_at": "2026-12-20T11:30:21Z",
+    "duracao": 30,
+    "duration": 30,
+    "idioma": "en",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 90.76,
+    "analise_ia": {
+      "potencial": 85,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "O clipe mostra uma briga caótica de rua em grupo no GTA V com reações muito engraçadas e gritos do streamer, excelente ritmo para o formato de Shorts.",
+      "titulo": "Briga caótica de rua no GTA",
+      "modelo": "gemini-3.5-flash-lite"
+    }
+  },
+  {
+    "id": "SleepyApatheticBarracudaWutFace-5SnC-S5YOEhROw3g",
+    "broadcaster_id": "480299813",
+    "broadcaster_name": "reemknocks",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "reemknocks",
+    "titulo": "IM A OFFLINE GAMER 💫 All It Takes Is Dedication To Create A Lifestyle 💫 !discord !yt !com",
+    "title": "IM A OFFLINE GAMER 💫 All It Takes Is Dedication To Create A Lifestyle 💫 !discord !yt !com",
+    "url": "https://www.twitch.tv/reemknocks/clip/SleepyApatheticBarracudaWutFace-5SnC-S5YOEhROw3g",
+    "visualizacoes": 281,
+    "view_count": 281,
+    "criado_em": "2026-12-20T11:37:46Z",
+    "created_at": "2026-12-20T11:37:46Z",
+    "duracao": 30,
+    "duration": 30,
+    "idioma": "en",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 74.11,
+    "analise_ia": {
+      "potencial": 25,
+      "categoria": "outro",
+      "conteudo_improprio": false,
+      "motivo": "O clipe consiste em gemidos e barulhos estranhos durante uma transmissão de GTA V sem contexto ou jogabilidade interessante, o que limita o apelo para um público geral.",
+      "titulo": "Streamer faz barulhos estranhos durante live",
+      "modelo": "gemini-3.5-flash-lite"
+    }
   }
 ]
