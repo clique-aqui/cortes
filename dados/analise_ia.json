@@ -4982,5 +4982,33 @@
       "titulo": "Streamer faz barulhos estranhos durante live",
       "modelo": "gemini-3.5-flash-lite"
     }
+  },
+  {
+    "id": "ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd",
+    "broadcaster_id": "42141251",
+    "broadcaster_name": "MasterSnakou",
+    "game_id": "1867279146",
+    "plataforma": "twitch",
+    "canal": "MasterSnakou",
+    "titulo": "CHEF 😂",
+    "title": "CHEF 😂",
+    "url": "https://www.twitch.tv/mastersnakou/clip/ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd",
+    "visualizacoes": 262,
+    "view_count": 262,
+    "criado_em": "2026-12-21T17:59:05Z",
+    "created_at": "2026-12-21T17:59:05Z",
+    "duracao": 60,
+    "duration": 60,
+    "idioma": "fr",
+    "categoria": "Grand Theft Auto VI",
+    "pontuacao": 76.14,
+    "analise_ia": {
+      "potencial": 40,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "O streamer ri de um detalhe inusitado do jogo e tenta inventar uma piada na hora, mas o momento é um pouco arrastado e comum de gameplay.",
+      "titulo": "Streamer tenta inventar piada no GTA VI",
+      "modelo": "gemini-3.5-flash-lite"
+    }
   }
 ]
