@@ -5234,5 +5234,33 @@
       "titulo": "Ela só queria tirar a mulher do carro e deu ruim",
       "modelo": "gemini-3.8-flash"
     }
+  },
+  {
+    "id": "ColdbloodedMildPepperKreygasm-pz6SYADcQnE2S6Qh",
+    "broadcaster_id": "143646010",
+    "broadcaster_name": "LuckyChamu",
+    "game_id": "1867279146",
+    "plataforma": "twitch",
+    "canal": "LuckyChamu",
+    "titulo": "What a run",
+    "title": "What a run",
+    "url": "https://www.twitch.tv/luckychamu/clip/ColdbloodedMildPepperKreygasm-pz6SYADcQnE2S6Qh",
+    "visualizacoes": 243,
+    "view_count": 243,
+    "criado_em": "2026-12-23T09:07:36Z",
+    "created_at": "2026-12-23T09:07:36Z",
+    "duracao": 30,
+    "duration": 30,
+    "idioma": "en",
+    "categoria": "Grand Theft Auto VI",
+    "pontuacao": 90.9,
+    "analise_ia": {
+      "potencial": 70,
+      "categoria": "reação",
+      "conteudo_improprio": false,
+      "motivo": "O streamer tem uma reação animada e engraçada ao morrer após uma longa sequência de roubos a banco.",
+      "titulo": "Reagindo à morte após uma sequência incrível",
+      "modelo": "gemini-3.5-flash"
+    }
   }
 ]
