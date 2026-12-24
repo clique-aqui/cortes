@@ -5262,5 +5262,33 @@
       "titulo": "Reagindo à morte após uma sequência incrível",
       "modelo": "gemini-3.5-flash"
     }
+  },
+  {
+    "id": "PricklyFamousBearTriHard-awoOLkENoLlYaMaB",
+    "broadcaster_id": "862499417",
+    "broadcaster_name": "CR_VanilLa",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "CR_VanilLa",
+    "titulo": "「いやもう、解った。もうキミたちで解決させて？もう。もういいわ。うん...え・・もう何か・・全部、すべてが自業自得だわ」とバニさんが皆を一喝する。",
+    "title": "「いやもう、解った。もうキミたちで解決させて？もう。もういいわ。うん...え・・もう何か・・全部、すべてが自業自得だわ」とバニさんが皆を一喝する。",
+    "url": "https://www.twitch.tv/cr_vanilla/clip/PricklyFamousBearTriHard-awoOLkENoLlYaMaB",
+    "visualizacoes": 17011,
+    "view_count": 17011,
+    "criado_em": "2026-12-24T10:21:29Z",
+    "created_at": "2026-12-24T10:21:29Z",
+    "duracao": 49.7,
+    "duration": 49.7,
+    "idioma": "ja",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 98.19,
+    "analise_ia": {
+      "potencial": 30,
+      "categoria": "outro",
+      "conteudo_improprio": false,
+      "motivo": "O clipe consiste apenas em jogadores fantasiados conversando e subindo no teto de uma estrutura, sem grandes momentos de ação ou humor evidente.",
+      "titulo": "Jogadores conversam fantasiados no teto do predio",
+      "modelo": "gemini-3.5-flash"
+    }
   }
 ]
