@@ -5486,5 +5486,61 @@
       "titulo": "Combate insano e jogada impressionante no GTA RP",
       "modelo": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "EsteemedFurtiveSharkAllenHuhu-8GXv437vcfPASMyi",
+    "broadcaster_id": "818506560",
+    "broadcaster_name": "ごっちゃんマイキー",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "ごっちゃんマイキー",
+    "titulo": "推し活のチャンスを逃してガッカリするごっちゃん",
+    "title": "推し活のチャンスを逃してガッカリするごっちゃん",
+    "url": "https://www.twitch.tv/gocchanmikey/clip/EsteemedFurtiveSharkAllenHuhu-8GXv437vcfPASMyi",
+    "visualizacoes": 3432,
+    "view_count": 3432,
+    "criado_em": "2026-12-25T14:11:08Z",
+    "created_at": "2026-12-25T14:11:08Z",
+    "duracao": 60,
+    "duration": 60,
+    "idioma": "ja",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 97.57,
+    "analise_ia": {
+      "potencial": 35,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "Conversa casual em servidor de GTA RP onde o jogador lamenta ter perdido a chance de dar carona para outro participante.",
+      "titulo": "Perdeu a chance de dar carona pro amigo no GTA RP",
+      "modelo": "gemini-3.6-flash"
+    }
+  },
+  {
+    "id": "FastNaiveVanillaVoteNay-FQ6R6Wy92YQ0ZilW",
+    "broadcaster_id": "818506560",
+    "broadcaster_name": "ごっちゃんマイキー",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "ごっちゃんマイキー",
+    "titulo": "推し葛葉くんからのありがとう",
+    "title": "推し葛葉くんからのありがとう",
+    "url": "https://www.twitch.tv/gocchanmikey/clip/FastNaiveVanillaVoteNay-FQ6R6Wy92YQ0ZilW",
+    "visualizacoes": 2539,
+    "view_count": 2539,
+    "criado_em": "2026-12-25T14:08:31Z",
+    "created_at": "2026-12-25T14:08:31Z",
+    "duracao": 30,
+    "duration": 30,
+    "idioma": "ja",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 84.54,
+    "analise_ia": {
+      "potencial": 25,
+      "categoria": "outro",
+      "conteudo_improprio": false,
+      "motivo": "O clipe mostra apenas uma conversa casual entre jogadores perto de máquinas de caça-níqueis, sem momentos engraçados, reações marcantes ou grande destaque.",
+      "titulo": "Conversando perto das máquinas de caça-níqueis",
+      "modelo": "gemini-3.6-flash"
+    }
   }
 ]

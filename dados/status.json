@@ -1,14 +1,14 @@
 {
-  "ultima_busca": "2026-12-25T14:28:37.170715+00:00",
+  "ultima_busca": "2026-12-25T20:01:36.946845+00:00",
   "plataforma": "Twitch",
   "transmissoes_encontradas": 100,
   "situacao": "Busca concluída",
-  "espectadores_totais": 139705,
-  "ultima_analise_ia": "2026-12-25T14:31:05.748025+00:00",
-  "clipes_analisados_ia": 3,
+  "espectadores_totais": 53237,
+  "ultima_analise_ia": "2026-12-25T20:02:55.582886+00:00",
+  "clipes_analisados_ia": 2,
   "categorias": [
     "Grand Theft Auto VI",
     "Grand Theft Auto V"
   ],
-  "aprovados_na_fila": 1
+  "aprovados_na_fila": 0
 }
