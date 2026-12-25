@@ -5374,5 +5374,33 @@
       "titulo": "Refletindo sobre a historia da Paleto Gang",
       "modelo": "gemini-3.8-flash"
     }
+  },
+  {
+    "id": "FreezingInventiveWormChefFrank-eh2cMm3t2FUX36Eo",
+    "broadcaster_id": "738493418",
+    "broadcaster_name": "Madi2hottyy",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "Madi2hottyy",
+    "titulo": "/",
+    "title": "/",
+    "url": "https://www.twitch.tv/madi2hottyy/clip/FreezingInventiveWormChefFrank-eh2cMm3t2FUX36Eo",
+    "visualizacoes": 125,
+    "view_count": 125,
+    "criado_em": "2026-12-24T18:04:21Z",
+    "created_at": "2026-12-24T18:04:21Z",
+    "duracao": 60,
+    "duration": 60,
+    "idioma": "en",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 94.68,
+    "analise_ia": {
+      "potencial": 78,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "O jogador tenta ameaçar chamar a polícia após se levantar em um RP e leva outro nocaute imediato e inesperado.",
+      "titulo": "Ameaçou chamar a polícia no GTA RP e se deu mal",
+      "modelo": "gemini-3.6-flash"
+    }
   }
 ]
