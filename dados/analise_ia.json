@@ -5822,5 +5822,33 @@
       "titulo": "Morrendo de forma bizarra no GTA",
       "modelo": "gemini-3.5-flash-lite"
     }
+  },
+  {
+    "id": "ResoluteSavoryLarkAMPEnergyCherry-AuWJrUslHQxbfGhP",
+    "broadcaster_id": "116965093",
+    "broadcaster_name": "Middleeetv",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "Middleeetv",
+    "titulo": "らっだぁさんが神がかってた",
+    "title": "らっだぁさんが神がかってた",
+    "url": "https://www.twitch.tv/middleeetv/clip/ResoluteSavoryLarkAMPEnergyCherry-AuWJrUslHQxbfGhP",
+    "visualizacoes": 10859,
+    "view_count": 10859,
+    "criado_em": "2026-12-26T14:33:08Z",
+    "created_at": "2026-12-26T14:33:08Z",
+    "duracao": 60,
+    "duration": 60,
+    "idioma": "ja",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 91.02,
+    "analise_ia": {
+      "potencial": 18,
+      "categoria": "outro",
+      "conteudo_improprio": false,
+      "motivo": "O clipe consiste apenas em personagens conversando sentados à mesa enquanto assistem a uma TV, sem ação dinâmica ou momentos de destaque.",
+      "titulo": "Personagens conversam e assistem TV no GTA RP",
+      "modelo": "gemini-3.8-flash"
+    }
   }
 ]
