@@ -5850,5 +5850,61 @@
       "titulo": "Personagens conversam e assistem TV no GTA RP",
       "modelo": "gemini-3.8-flash"
     }
+  },
+  {
+    "id": "GrossCovertSamosaTwitchRaid-6RTVi2BUa4cp8lRE",
+    "broadcaster_id": "198758158",
+    "broadcaster_name": "parkenharbor",
+    "game_id": "1867279146",
+    "plataforma": "twitch",
+    "canal": "parkenharbor",
+    "titulo": "🚗GET IN WE'RE GOING GTA'ING | NETHERLANDS !VLOG",
+    "title": "🚗GET IN WE'RE GOING GTA'ING | NETHERLANDS !VLOG",
+    "url": "https://www.twitch.tv/parkenharbor/clip/GrossCovertSamosaTwitchRaid-6RTVi2BUa4cp8lRE",
+    "visualizacoes": 376,
+    "view_count": 376,
+    "criado_em": "2026-12-27T02:57:40Z",
+    "created_at": "2026-12-27T02:57:40Z",
+    "duracao": 30,
+    "duration": 30,
+    "idioma": "en",
+    "categoria": "Grand Theft Auto VI",
+    "pontuacao": 90.33,
+    "analise_ia": {
+      "potencial": 40,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "A streamer imita o diálogo dos personagens do jogo em tom cômico e é surpreendida por uma raid, mas o momento é morno para gerar grande alcance em Shorts.",
+      "titulo": "Imitando a fala dos personagens durante a live",
+      "modelo": "gemini-3.6-flash"
+    }
+  },
+  {
+    "id": "BoredPhilanthropicPlumageDBstyle-JLRAKT2cdewgFOUz",
+    "broadcaster_id": "198758158",
+    "broadcaster_name": "parkenharbor",
+    "game_id": "1867279146",
+    "plataforma": "twitch",
+    "canal": "parkenharbor",
+    "titulo": "🚗GET IN WE'RE GOING GTA'ING | NETHERLANDS !VLOG",
+    "title": "🚗GET IN WE'RE GOING GTA'ING | NETHERLANDS !VLOG",
+    "url": "https://www.twitch.tv/parkenharbor/clip/BoredPhilanthropicPlumageDBstyle-JLRAKT2cdewgFOUz",
+    "visualizacoes": 195,
+    "view_count": 195,
+    "criado_em": "2026-12-27T03:46:49Z",
+    "created_at": "2026-12-27T03:46:49Z",
+    "duracao": 30,
+    "duration": 30,
+    "idioma": "en",
+    "categoria": "Grand Theft Auto VI",
+    "pontuacao": 66.6,
+    "analise_ia": {
+      "potencial": 30,
+      "categoria": "outro",
+      "conteudo_improprio": false,
+      "motivo": "O clipe mostra apenas gameplay comum de GTA enquanto a streamer conversa e agradece o chat, sem momentos marcantes.",
+      "titulo": "Streamer rouba carro no GTA enquanto conversa com a live",
+      "modelo": "gemini-3.6-flash"
+    }
   }
 ]
