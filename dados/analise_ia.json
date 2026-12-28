@@ -5990,5 +5990,61 @@
       "titulo": "Achou que estava livre mas foi preso no GTA RP",
       "modelo": "gemini-3.5-flash"
     }
+  },
+  {
+    "id": "CovertCarefulWitchFunRun-hrfqt-Knw8zWHzRB",
+    "broadcaster_id": "729639945",
+    "broadcaster_name": "perra",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "perra",
+    "titulo": "Jossan vaknar med claes hemsläp",
+    "title": "Jossan vaknar med claes hemsläp",
+    "url": "https://www.twitch.tv/perra/clip/CovertCarefulWitchFunRun-hrfqt-Knw8zWHzRB",
+    "visualizacoes": 603,
+    "view_count": 603,
+    "criado_em": "2026-12-27T20:54:18Z",
+    "created_at": "2026-12-27T20:54:18Z",
+    "duracao": 30.4,
+    "duration": 30.4,
+    "idioma": "sv",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 90.22,
+    "analise_ia": {
+      "potencial": 75,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "Uma cena engraçada de RP no GTA V onde o personagem é surpreendido em uma situação embaraçosa, gerando boas risadas do streamer.",
+      "titulo": "Momento extremamente constrangedor no GTA RP",
+      "modelo": "gemini-3.5-flash"
+    }
+  },
+  {
+    "id": "MuddyCuriousElkDxCat-cx05CF0q5bD87d1N",
+    "broadcaster_id": "729639945",
+    "broadcaster_name": "perra",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "perra",
+    "titulo": "???",
+    "title": "???",
+    "url": "https://www.twitch.tv/perra/clip/MuddyCuriousElkDxCat-cx05CF0q5bD87d1N",
+    "visualizacoes": 340,
+    "view_count": 340,
+    "criado_em": "2026-12-27T22:15:54Z",
+    "created_at": "2026-12-27T22:15:54Z",
+    "duracao": 27.9,
+    "duration": 27.9,
+    "idioma": "sv",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 68.98,
+    "analise_ia": {
+      "potencial": 10,
+      "categoria": "outro",
+      "conteudo_improprio": false,
+      "motivo": "O clipe apenas mostra o personagem caminhando pela casa no GTA RP sem acontecimentos marcantes ou humor claro.",
+      "titulo": "Arrumando a casa no GTA RP",
+      "modelo": "gemini-3.8-flash"
+    }
   }
 ]
