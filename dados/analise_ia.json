@@ -6298,5 +6298,33 @@
       "titulo": "Pessoa misteriosa aparece dentro do apartamento trancado",
       "modelo": "gemini-3.6-flash"
     }
+  },
+  {
+    "id": "AgitatedProudKiwiFrankerZ--M25WH2F1HuEkFiC",
+    "broadcaster_id": "862499417",
+    "broadcaster_name": "CR_VanilLa",
+    "game_id": "32982",
+    "plataforma": "twitch",
+    "canal": "CR_VanilLa",
+    "titulo": "アマルRPを支えるNPCバニラwww",
+    "title": "アマルRPを支えるNPCバニラwww",
+    "url": "https://www.twitch.tv/cr_vanilla/clip/AgitatedProudKiwiFrankerZ--M25WH2F1HuEkFiC",
+    "visualizacoes": 7315,
+    "view_count": 7315,
+    "criado_em": "2026-12-29T17:37:22Z",
+    "created_at": "2026-12-29T17:37:22Z",
+    "duracao": 57.5,
+    "duration": 57.5,
+    "idioma": "ja",
+    "categoria": "Grand Theft Auto V",
+    "pontuacao": 91.41,
+    "analise_ia": {
+      "potencial": 25,
+      "categoria": "engraçado",
+      "conteudo_improprio": false,
+      "motivo": "O clipe mostra uma situação engraçada com NPCs no GTA, mas a ação se estende um pouco e perde ritmo no final.",
+      "titulo": "NPC empurrando moto no GTA V",
+      "modelo": "gemini-3.5-flash-lite"
+    }
   }
 ]
