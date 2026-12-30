@@ -25,7 +25,7 @@ def _numero(nome, padrao):
 # AJUSTES (todos podem ser trocados por variáveis no GitHub)
 # ==========================================
 
-MAX_CANAIS = int(_numero("MAX_CANAIS", 15))                  # lives que terão clipes buscados
+MAX_CANAIS = int(_numero("MAX_CANAIS", 25))                  # lives que terão clipes buscados
 CLIPES_POR_CANAL = int(_numero("MAX_CLIPS_PER_CHANNEL", 10))
 DIAS_CLIPES = int(_numero("DIAS_CLIPES", 1))                 # 1 = clipes de hoje
 MIN_VIEWS = int(_numero("MIN_CLIP_VIEWS", 100))
@@ -118,6 +118,21 @@ def recente(clipe):
     return idade <= MAX_IDADE_HORAS * 3600
 
 
+def alternar_jogos(itens):
+    """Intercala os jogos (1º de cada, depois 2º de cada...), mantendo a ordem interna."""
+    grupos = {}
+    for item in itens:
+        grupos.setdefault(item.get("game_id"), []).append(item)
+
+    filas = list(grupos.values())
+    return [
+        fila[i]
+        for i in range(max(map(len, filas), default=0))
+        for fila in filas
+        if i < len(fila)
+    ]
+
+
 def atualizar_status(**campos):
     dados = carregar("status.json", {})
     dados.update(campos)
@@ -166,7 +181,7 @@ def executar_busca():
     atualizar_status(
         ultima_busca=datetime.now(timezone.utc).isoformat(),
         plataforma="Twitch",
-        categorias=categorias_configuradas() or "todas",
+        categorias=sorted({live.get("categoria") for live in transmissoes}),
         transmissoes_encontradas=len(transmissoes),
         espectadores_totais=sum(
             live.get("espectadores", 0)
@@ -207,7 +222,7 @@ def executar_busca_clipes():
     twitch = Twitch()
     postados = carregar_postados()
 
-    # Só aceita clipes das categorias monitoradas (ex.: GTA), mesmo que o
+    # Só aceita clipes das categorias monitoradas (os jogos do momento), mesmo que o
     # streamer tenha mudado de jogo durante a live.
     filtrar_jogo = bool(categorias_configuradas())
     jogos_permitidos = {
@@ -219,7 +234,7 @@ def executar_busca_clipes():
 
     todos_clipes = []
 
-    for live in transmissoes[:MAX_CANAIS]:
+    for live in alternar_jogos(transmissoes)[:MAX_CANAIS]:
         canal = live.get("canal", "Desconhecido")
         canal_id = live.get("canal_id")
 
@@ -397,6 +412,8 @@ def selecionar_melhores_clipes():
 
         if contagem[canal] <= MAX_CLIPES_POR_CANAL_NA_LISTA:
             variados.append(clipe)
+
+    variados = alternar_jogos(variados)
 
     salvar("melhores_clipes.json", variados)
 

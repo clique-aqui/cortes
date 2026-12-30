@@ -9,7 +9,12 @@ API = "https://api.twitch.tv/helix"
 # Para mudar sem mexer no código: crie a variável CATEGORIAS no GitHub
 # (Settings > Secrets and variables > Actions > Variables).
 # Use "todas" para acompanhar qualquer categoria.
-CATEGORIAS_PADRAO = "Grand Theft Auto VI,Grand Theft Auto V"
+# "top" = os jogos mais assistidos na Twitch no momento (atualiza sozinho).
+CATEGORIAS_PADRAO = "top"
+TOTAL_JOGOS = 5
+LIVES_POR_JOGO = 20
+# Categorias que não são jogo de videogame ou que dão problema no YouTube.
+IGNORAR = {"Just Chatting", "IRL", "Slots", "Virtual Casino", "Sports", "Music"}
 
 
 def categorias_configuradas():
@@ -72,41 +77,41 @@ class Twitch:
         dados = self.requisicao("games", {"name": nomes}).get("data", [])
         return {jogo["id"]: jogo["name"] for jogo in dados}
 
+    def jogos_mais_vistos(self, total=TOTAL_JOGOS):
+        """Devolve {game_id: nome}. Categorias que não são jogo vêm sem igdb_id."""
+        dados = self.requisicao("games/top", {"first": 50}).get("data", [])
+        jogos = [
+            jogo for jogo in dados
+            if jogo.get("igdb_id") and jogo["name"] not in IGNORAR
+        ]
+        return {jogo["id"]: jogo["name"] for jogo in jogos[:total]}
+
     def descobrir_transmissoes(self, limite=100):
         nomes = categorias_configuradas()
-        filtro = {}
 
-        if nomes:
+        if not nomes:
+            return self.listar_lives({}, limite)
+
+        if [nome.lower() for nome in nomes] == ["top"]:
+            categorias = self.jogos_mais_vistos()
+        else:
             categorias = self.achar_categorias(nomes)
-            if not categorias:
-                print("Nenhuma destas categorias existe na Twitch:", nomes, flush=True)
-                return []
-            print("Categorias monitoradas:", list(categorias.values()), flush=True)
-            filtro = {"game_id": list(categorias)}
 
+        if not categorias:
+            print("Nenhuma categoria encontrada na Twitch:", nomes, flush=True)
+            return []
+
+        print("Categorias monitoradas:", list(categorias.values()), flush=True)
+
+        # Uma busca por jogo, para o maior não esconder os outros.
         encontrados = []
-        cursor = None
-
-        while len(encontrados) < limite:
-            params = {"first": min(100, limite - len(encontrados)), **filtro}
-
-            if cursor:
-                params["after"] = cursor
-
-            resultado = self.requisicao("streams", params)
-            transmissoes = resultado.get("data", [])
-
-            if not transmissoes:
-                break
-
-            encontrados.extend(transmissoes)
-
-            cursor = resultado.get("pagination", {}).get("cursor")
-
-            if not cursor:
-                break
-
+        for game_id in categorias:
+            encontrados += self.listar_lives({"game_id": game_id}, LIVES_POR_JOGO)
         return encontrados
+
+    def listar_lives(self, filtro, limite):
+        resultado = self.requisicao("streams", {"first": min(limite, 100), **filtro})
+        return resultado.get("data", [])
 
     def buscar_clipes(self, broadcaster_id, dias=1, limite=10):
         inicio = (
