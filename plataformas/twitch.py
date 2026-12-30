@@ -12,6 +12,7 @@ API = "https://api.twitch.tv/helix"
 # "top" = os jogos mais assistidos na Twitch no momento (atualiza sozinho).
 CATEGORIAS_PADRAO = "top"
 TOTAL_JOGOS = 5
+JOGOS_FIXOS = ["Grand Theft Auto VI"]  # sempre entram, mesmo fora do top
 LIVES_POR_JOGO = 20
 # Categorias que não são jogo de videogame ou que dão problema no YouTube.
 IGNORAR = {"Just Chatting", "IRL", "Slots", "Virtual Casino", "Sports", "Music"}
@@ -93,7 +94,11 @@ class Twitch:
             return self.listar_lives({}, limite)
 
         if [nome.lower() for nome in nomes] == ["top"]:
-            categorias = self.jogos_mais_vistos()
+            categorias = self.achar_categorias(JOGOS_FIXOS)
+            for game_id, nome in self.jogos_mais_vistos().items():
+                if len(categorias) >= TOTAL_JOGOS:
+                    break
+                categorias.setdefault(game_id, nome)
         else:
             categorias = self.achar_categorias(nomes)
 
