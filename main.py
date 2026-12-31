@@ -133,6 +133,24 @@ def alternar_jogos(itens):
     ]
 
 
+def salvar_capas(transmissoes):
+    """Guarda o endereço da capa de cada jogo, usada no topo do vídeo."""
+    ids = sorted({live["game_id"] for live in transmissoes if live.get("game_id")})
+    if not ids:
+        return
+
+    try:
+        jogos = Twitch().requisicao("games", {"id": ids[:100]}).get("data", [])
+    except Exception as erro:
+        print("Aviso: não consegui buscar as capas:", erro, flush=True)
+        return
+
+    capas = carregar("capas.json", {})
+    for jogo in jogos:
+        capas[jogo["id"]] = {"nome": jogo["name"], "capa": jogo.get("box_art_url", "")}
+    salvar("capas.json", capas)
+
+
 def atualizar_status(**campos):
     dados = carregar("status.json", {})
     dados.update(campos)
@@ -177,6 +195,7 @@ def executar_busca():
     )
 
     salvar("transmissoes.json", transmissoes)
+    salvar_capas(transmissoes)
 
     atualizar_status(
         ultima_busca=datetime.now(timezone.utc).isoformat(),

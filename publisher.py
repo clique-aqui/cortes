@@ -1,7 +1,9 @@
 import json
 import os
+import re
 import subprocess
 import textwrap
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -154,6 +156,42 @@ def make_card(title, creator, output):
     image.save(output)
 
 
+def game_image(clip):
+    """Imagem do topo, sempre do jogo do clipe.
+
+    1) fotos/<nome-do-jogo>.png (se você enviar uma); 2) foto.png, só para GTA 6;
+    3) capa oficial da Twitch; 4) um quadro com o nome do jogo.
+    """
+    name = clip.get("categoria") or "Gaming"
+    slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    for ext in ("png", "jpg", "jpeg", "webp"):
+        own = BASE / "fotos" / f"{slug}.{ext}"
+        if own.exists():
+            return own
+
+    if name == "Grand Theft Auto VI" and PHOTO.exists():
+        return PHOTO
+
+    TMP.mkdir(exist_ok=True)
+    target = TMP / f"capa-{slug}.png"
+    url = read_json(DATA / "capas.json", {}).get(clip.get("game_id"), {}).get("capa")
+    if url:
+        try:
+            url = url.replace("{width}", "600").replace("{height}", "800")
+            urllib.request.urlretrieve(url, target)
+            Image.open(target).convert("RGB").save(target, "PNG")
+            return target
+        except Exception as error:
+            print("Aviso: não consegui baixar a capa:", error)
+
+    image = Image.new("RGB", (1000, 380), (20, 20, 30))
+    ImageDraw.Draw(image).multiline_text(
+        (500, 190), "\n".join(textwrap.wrap(name.upper(), 18)),
+        font=ImageFont.truetype(FONT, 72), fill="white", anchor="mm", align="center")
+    image.save(target, "PNG")
+    return target
+
+
 def edit_video(source, photo, card, output):
     """Vertical 1080x1920: fundo desfocado, clipe no meio, sua foto no topo, título embaixo."""
     filt = (
@@ -162,8 +200,8 @@ def edit_video(source, photo, card, output):
         "scale=108:192,boxblur=3:2,scale=1080:1920[bg];"
         "[b]scale=1080:-2[fg];"
         "[bg][fg]overlay=0:(H-h)/2[v1];"
-        "[1:v]scale=w=1000:h=380:force_original_aspect_ratio=decrease[foto];"
-        "[v1][foto]overlay=(W-w)/2:150[v2];"
+        "[1:v]scale=w=1000:h=480:force_original_aspect_ratio=decrease[foto];"
+        "[v1][foto]overlay=(W-w)/2:130[v2];"
         "[2:v]scale=1080:380:force_original_aspect_ratio=decrease[card];"
         "[v2][card]overlay=(W-w)/2:1330[v]"
     )
@@ -317,7 +355,7 @@ def main():
             print(f"Preparando {creator} | {title} | {views} views | IA {score}")
             download_clip(clip, raw)
             make_card(title, creator, card)
-            edit_video(raw, PHOTO, card, final)
+            edit_video(raw, game_image(clip), card, final)
             video_id = upload(final, title, clip, privacy)
         except Exception as error:
             print(f"Falha ao publicar {clip_id}: {error}")
