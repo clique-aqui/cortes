@@ -1,10 +1,10 @@
 {
-  "ultima_busca": "2027-01-01T17:45:18.952202+00:00",
+  "ultima_busca": "2027-01-01T22:55:23.434793+00:00",
   "plataforma": "Twitch",
-  "transmissoes_encontradas": 97,
+  "transmissoes_encontradas": 99,
   "situacao": "Busca concluída",
-  "espectadores_totais": 264287,
-  "ultima_analise_ia": "2027-01-01T17:46:31.758393+00:00",
+  "espectadores_totais": 240279,
+  "ultima_analise_ia": "2027-01-01T22:57:53.573202+00:00",
   "clipes_analisados_ia": 3,
   "categorias": [
     "Escape from Tarkov",
@@ -13,5 +13,5 @@
     "Path of Exile 2",
     "World of Warcraft"
   ],
-  "aprovados_na_fila": 0
+  "aprovados_na_fila": 1
 }
