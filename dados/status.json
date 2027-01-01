@@ -1,9 +1,9 @@
 {
-  "ultima_busca": "2027-01-01T02:09:40.005865+00:00",
+  "ultima_busca": "2027-01-01T09:43:19.316379+00:00",
   "plataforma": "Twitch",
-  "transmissoes_encontradas": 99,
+  "transmissoes_encontradas": 100,
   "situacao": "Busca concluída",
-  "espectadores_totais": 257436,
+  "espectadores_totais": 145356,
   "ultima_analise_ia": "2027-01-01T02:10:44.866534+00:00",
   "clipes_analisados_ia": 3,
   "categorias": [
@@ -11,7 +11,7 @@
     "Grand Theft Auto VI",
     "League of Legends",
     "Path of Exile 2",
-    "World of Warcraft"
+    "Teamfight Tactics"
   ],
   "aprovados_na_fila": 3
 }
