@@ -26,5 +26,9 @@
   "513143": {
     "nome": "Teamfight Tactics",
     "capa": "https://static-cdn.jtvnw.net/ttv-boxart/513143-{width}x{height}.jpg"
+  },
+  "33214": {
+    "nome": "Fortnite",
+    "capa": "https://static-cdn.jtvnw.net/ttv-boxart/33214-{width}x{height}.jpg"
   }
 }
